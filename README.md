@@ -1,1 +1,2 @@
 # StudyAssistant
+# StudentAssistantAi
